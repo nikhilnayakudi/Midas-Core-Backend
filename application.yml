@@ -1,0 +1,21 @@
+general:
+  kafka-topic: midas-transactions
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/Hello
+    username: postgres
+    password: 1234
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+logging:
+  level:
+    org.springframework.security: DEBUG
+server:
+  port: 33400
+Hibernate: insert into transaction_records (amount, incentiveamount, datetime, sender_id, recipient_id) values (?, ?, ?, ?, ?)
+
